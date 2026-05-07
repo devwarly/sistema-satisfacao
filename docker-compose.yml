@@ -1,8 +1,9 @@
 services:
   app:
     build: .
-    # image: php:8.2-apache
     restart: always
+    env_file:
+      - .env
     volumes:
       - ./app:/var/www/html
     ports:
